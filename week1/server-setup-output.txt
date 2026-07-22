@@ -1,0 +1,7 @@
+[11:14:18] Starting server setup...
+[11:14:18] Updating package lists...
+[11:16:49] Packages updated.
+[11:16:49] Installing packages: git curl vim htop wget unzip net-tools
+[11:16:55] Packages installed.
+[11:16:55] Created user devopsuser
+[06:16:55] Timezone set.
